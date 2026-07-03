@@ -1,6 +1,6 @@
 module github.com/chongyangshi/yronwood
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/monzo/slog v0.0.0-20211123154010-52a5ddb2ba55
@@ -17,8 +17,8 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/stretchr/objx v0.5.0 // indirect
 	github.com/stretchr/testify v1.8.4 // indirect
-	golang.org/x/net v0.38.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
